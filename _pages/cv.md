@@ -11,14 +11,14 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Studying Biological Engineering and looking for internships or research groups based in cancer research.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Biological Engineering*  
+  Graduation: May, 2028
 
 ---
 
